@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#18251e"><title>Salt & Saddle — Frontier Fishing</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Rye&display=swap');
+:root{--ink:#f3e9d1;--muted:#a9aa91;--gold:#eab35d}*{box-sizing:border-box}body{margin:0;background:#17231e;color:var(--ink);font-family:'DM Sans',sans-serif;min-height:100vh;overflow:hidden}.app{height:100dvh;display:flex;flex-direction:column;background:radial-gradient(ellipse at 50% 0%,#314437,#17231e 70%)}header{height:76px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,4vw,54px);border-bottom:1px solid #ffffff14;background:#101914b8;z-index:2}.brand{display:flex;align-items:center;gap:14px}.brand-mark{width:42px;height:42px;display:grid;place-items:center;border:1px solid #dfaa61;border-radius:50%;color:#eab35d;font-size:23px;background:#d69b3d18}.brand h1{font:22px 'Rye',serif;letter-spacing:.04em;margin:0;color:#f5e8cb}.brand small{display:block;color:#a8ae96;font:10px 'DM Mono',monospace;text-transform:uppercase;letter-spacing:.22em;margin-top:3px}.head-right{display:flex;align-items:center;gap:10px}.era-pill,.sound-btn{border:1px solid #ffffff1b;background:#ffffff09;color:#c5c6ad;border-radius:99px;padding:9px 13px;font:10px 'DM Mono',monospace;letter-spacing:.08em}.sound-btn{cursor:pointer;color:#ecd5a4}.stage{position:relative;flex:1;min-height:0;overflow:hidden;margin:16px clamp(10px,2.2vw,32px) 20px;border:1px solid #d5bd8438;border-radius:12px;background:#c5b07d;box-shadow:0 20px 70px #080e0b66;touch-action:none}.scene{display:block;width:100%;height:100%;object-fit:fill}.vignette{position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 100px #15251c4d,inset 0 1px #ffffff30}.hud{position:absolute;inset:0;pointer-events:none}.quest{position:absolute;top:20px;left:20px;width:232px;padding:16px 17px 14px;border:1px solid #f4e3c04a;background:linear-gradient(145deg,#17271fe8,#1b2a23dc);border-radius:8px;box-shadow:0 8px 26px #17201730;backdrop-filter:blur(8px)}.eyebrow{font:9px 'DM Mono',monospace;color:#e3b362;text-transform:uppercase;letter-spacing:.18em}.quest h2{font:19px 'Rye',serif;margin:7px 0 3px;color:#f1e4c7}.quest p{font-size:11px;color:#b8bca9;margin:0;line-height:1.55}.quota{display:flex;align-items:center;justify-content:space-between;padding-top:12px;margin-top:11px;border-top:1px solid #ffffff20}.quota strong{font:18px 'DM Mono',monospace;color:#f4d18c}.fish-icons{letter-spacing:3px;color:#e5b969;font-size:15px}.right-tools{position:absolute;right:20px;top:20px;display:flex;gap:8px}.stat{min-width:84px;padding:9px 12px;border:1px solid #fff3;background:#1a2c25d9;border-radius:7px;text-align:right;backdrop-filter:blur(6px)}.stat label{display:block;color:#aeb6a3;font:8px 'DM Mono',monospace;letter-spacing:.14em;text-transform:uppercase}.stat b{font:15px 'DM Mono',monospace;color:#f5d490}.toast{position:absolute;left:50%;top:26px;transform:translate(-50%,-12px);opacity:0;padding:10px 17px;border-radius:6px;color:#f6e8ca;background:#1b2b24e8;border:1px solid #f2d39475;font:11px 'DM Mono',monospace;letter-spacing:.06em;transition:.22s;white-space:nowrap}.toast.show{opacity:1;transform:translate(-50%,0)}.bottom-bar{position:absolute;left:20px;right:20px;bottom:16px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px}.objective{font:10px 'DM Mono',monospace;color:#f4eddd;text-shadow:0 1px 5px #14231c;letter-spacing:.04em}.objective b{color:#f4cc7c}.keys{display:flex;gap:6px;align-items:center;padding:8px 11px;background:#192720db;border:1px solid #ffffff30;border-radius:6px;color:#b8bfad;font:9px 'DM Mono',monospace}.key{display:inline-grid;place-items:center;width:20px;height:19px;border:1px solid #ffffff44;border-radius:4px;color:#f0d7a2;font-size:10px}.cover{position:absolute;inset:0;z-index:3;display:grid;place-items:center;background:linear-gradient(90deg,#17231e82,#17231e35,#17231e83);transition:opacity .3s}.cover.hidden{opacity:0;pointer-events:none}.card{width:min(410px,calc(100% - 34px));text-align:center;padding:30px 34px 26px;border:1px solid #edcd8b80;border-radius:10px;background:linear-gradient(145deg,#192920f2,#1d2b24f2);box-shadow:0 18px 80px #101c17a8;position:relative}.card:before{content:'';position:absolute;inset:6px;border:1px solid #ffffff16;border-radius:6px;pointer-events:none}.card .badge{color:#eebd6b;font:10px 'DM Mono',monospace;letter-spacing:.22em;text-transform:uppercase}.card h2{font:clamp(28px,5vw,39px) 'Rye',serif;line-height:1.13;color:#f3e4c3;margin:13px 0 10px}.card p{font-size:13px;line-height:1.65;color:#c0c4b0;margin:0 auto 19px;max-width:320px}.card .tiny{font-size:10px;color:#929d8e;margin-top:13px}.primary{border:0;border-radius:5px;background:#e6ae58;color:#272719;padding:13px 23px;font:700 11px 'DM Mono',monospace;letter-spacing:.13em;text-transform:uppercase;cursor:pointer;box-shadow:0 3px 0 #9e6d31;transition:transform .15s,filter .15s}.primary:hover{filter:brightness(1.09);transform:translateY(-1px)}.touch-controls{display:none;pointer-events:auto}.sound-btn:focus-visible,.primary:focus-visible,.touch-controls button:focus-visible{outline:2px solid #ffd783;outline-offset:3px}
+@media(max-width:700px){header{height:62px;padding:0 14px}.brand-mark{width:35px;height:35px;font-size:18px}.brand h1{font-size:18px}.brand small{font-size:8px}.era-pill{display:none}.stage{margin:8px 7px;border-radius:8px}.quest{top:9px;left:9px;width:170px;padding:10px 11px}.quest h2{font-size:15px;margin:5px 0 2px}.quest p{font-size:9px}.eyebrow{font-size:8px}.quota{padding-top:7px;margin-top:6px}.quota strong{font-size:14px}.fish-icons{font-size:11px}.right-tools{right:8px;top:9px;gap:4px}.stat{min-width:56px;padding:6px 7px}.stat label{font-size:7px}.stat b{font-size:12px}.toast{top:91px;font-size:9px;padding:8px 11px}.bottom-bar{left:10px;right:10px;bottom:9px}.keys{display:none}.objective{font-size:8px}.touch-controls{position:absolute;inset:0;display:block}.pad{position:absolute;bottom:35px;left:14px;display:grid;grid-template-columns:37px 37px 37px;grid-template-rows:37px 37px 37px;gap:3px}.touch-controls button{border:1px solid #ffffff48;border-radius:8px;background:#1b2a23c9;color:#f2d798;font:15px 'DM Mono',monospace;backdrop-filter:blur(4px);touch-action:none;user-select:none}.pad button:nth-child(1){grid-column:2;grid-row:1}.pad button:nth-child(2){grid-column:1;grid-row:2}.pad button:nth-child(3){grid-column:2;grid-row:2}.pad button:nth-child(4){grid-column:3;grid-row:2}.pad button:nth-child(5){grid-column:2;grid-row:3}.actions{position:absolute;right:14px;bottom:38px;display:flex;flex-direction:column;gap:8px}.actions button{width:55px;height:49px;font-size:10px;letter-spacing:.04em}.actions .cast{background:#dba54e;color:#29271d;border-color:#ffe0a2}.card{padding:24px 23px 20px}.card p{font-size:12px}}
+@media(max-height:520px) and (min-width:701px){header{height:55px}.stage{margin-top:8px;margin-bottom:8px}.quest{top:10px;padding:10px}.quest p{display:none}.quota{margin-top:5px;padding-top:5px}.card{padding:20px}}
+</style></head>
+<body><div class="app"><header><div class="brand"><div class="brand-mark">✦</div><div><h1>Salt &amp; Saddle</h1><small>Frontier fishing · Est. 1887</small></div></div><div class="head-right"><span class="era-pill">✧ &nbsp; REDWATER TERRITORY</span><button class="sound-btn" id="soundBtn" aria-label="Toggle sound">♫ &nbsp; SOUND OFF</button></div></header>
+<main class="stage" id="stage"><canvas class="scene" id="game" aria-label="A cowboy fishing on the western shore"></canvas><div class="vignette"></div><div class="hud"><section class="quest"><div class="eyebrow">Today's bounty · 01</div><h2>Fill the fish basket</h2><p>Land 5 fish before sundown.<br>The old sea-lizard knows the best spots.</p><div class="quota"><strong id="catchCount">00 / 05</strong><span class="fish-icons" id="fishIcons">♧ ♧ ♧ ♧ ♧</span></div></section><div class="right-tools"><div class="stat"><label>WALLET</label><b id="coins">$ 12</b></div><div class="stat"><label>PARTNER</label><b id="mountLabel">ON FOOT</b></div></div><div class="toast" id="toast">A nibble!</div><div class="bottom-bar"><div class="objective" id="objective">Find the tide line &nbsp;·&nbsp; <b>SPACE</b> cast your line</div><div class="keys"><span class="key">W</span><span class="key">A</span><span class="key">S</span><span class="key">D</span> &nbsp;MOVE &nbsp; <span class="key">E</span> MOUNT &nbsp; <span class="key">SPACE</span> FISH</div></div></div>
+<div class="touch-controls" aria-label="Touch controls"><div class="pad"><button data-dir="up" aria-label="Move up">▲</button><button data-dir="left" aria-label="Move left">◀</button><button data-dir="down" aria-label="Move down">▼</button><button data-dir="right" aria-label="Move right">▶</button></div><div class="actions"><button id="mountTouch">RIDE</button><button class="cast" id="castTouch">CAST</button></div></div>
+<div class="cover" id="cover"><div class="card"><div class="badge" id="coverBadge">The untamed frontier · 1887</div><h2 id="coverTitle">A wild catch<br>awaits.</h2><p id="coverText">Saddle up, partner. The Redwater coast is crawling with strange fish — and one very helpful dinosaur.</p><button class="primary" id="startBtn">Ride out &nbsp; →</button><div class="tiny" id="coverTiny">WASD to roam · E to mount · SPACE to fish</div></div></div></main></div>
+<script>
+(()=>{'use strict';
+const canvas=document.getElementById('game'),ctx=canvas.getContext('2d'),stage=document.getElementById('stage');
+const W=1200,H=700;let dpr=1,scaleX=1,scaleY=1;
+function resize(){const r=stage.getBoundingClientRect();dpr=Math.min(devicePixelRatio||1,2);canvas.width=Math.round(r.width*dpr);canvas.height=Math.round(r.height*dpr);scaleX=canvas.width/W;scaleY=canvas.height/H;ctx.setTransform(scaleX,0,0,scaleY,0,0)}new ResizeObserver(resize).observe(stage);resize();
+const $=id=>document.getElementById(id);let mode='title',count=0,coins=12,elapsed=0,last=0,toastTimer=0,cast=null,fishies=[],particles=[],soundOn=false,audio=null;
+const player={x:520,y:354,face:1},horse={x:285,y:359,face:1},dino={x:827,y:380,face:-1};let mounted=null;const held=new Set();
+function shore(x){return 404+Math.sin(x*.006+1.1)*20+Math.sin(x*.014)*8}
+function clamp(v,a,b){return Math.max(a,Math.min(b,v))}
+function toast(s){const t=$('toast');t.textContent=s;t.classList.add('show');toastTimer=2.2}
+function updateHud(){$('catchCount').textContent=String(count).padStart(2,'0')+' / 05';$('fishIcons').textContent=Array.from({length:5},(_,i)=>i<count?'✦':'♧').join(' ');$('coins').textContent='$ '+coins;$('mountLabel').textContent=mounted==='horse'?'MUSTANG':mounted==='dino'?'SEA LIZARD':'ON FOOT';$('objective').innerHTML=cast?(cast.phase==='bite'?'<b>FISH ON! &nbsp; SPACE</b> reel them in!':'Watch your bobber...'):(mounted==='dino'?'<b>SPACE</b> cast from anywhere the water goes':mounted==='horse'?'<b>SPACE</b> cast near the waterline':'Find the tide line &nbsp;·&nbsp; <b>SPACE</b> cast your line')}
+function start(){mode='playing';count=0;coins=12;player.x=520;player.y=354;horse.x=285;horse.y=359;dino.x=827;dino.y=380;mounted=null;cast=null;fishies=[];particles=[];$('cover').classList.add('hidden');$('coverBadge').textContent='The untamed frontier · 1887';$('coverTitle').innerHTML='A wild catch<br>awaits.';updateHud();toast('Welcome to Redwater, partner!')}
+function win(){mode='win';mounted=null;cast=null;$('coverBadge').textContent='Bounty collected · Redwater remembers';$('coverTitle').innerHTML='Well, I’ll be.<br>That’s a haul!';$('coverText').textContent='Five fine fish and a pocket full of gold. The frontier has a new legend — and a dinosaur who expects a tip.';$('startBtn').textContent='Fish another day  →';$('coverTiny').textContent='Your catches: '+count+'  ·  Wallet: $'+coins;$('cover').classList.remove('hidden')}
+function ping(f,d){if(!soundOn)return;try{audio=audio||new(window.AudioContext||window.webkitAudioContext)();const o=audio.createOscillator(),g=audio.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(.035,audio.currentTime);g.gain.exponentialRampToValueAtTime(.001,audio.currentTime+d);o.connect(g);g.connect(audio.destination);o.start();o.stop(audio.currentTime+d)}catch{}}
+function pressSpace(){if(mode!=='playing')return;if(cast){if(cast.phase==='bite')catchFish();else if(cast.phase==='cast')cancelCast('The fish got away! Try another cast.');return}beginCast()}
+function beginCast(){const shoreline=shore(player.x),dist=Math.abs(player.y-shoreline);if(mounted!=='dino'&&dist>105){toast('Get closer to the water, partner!');return}if(mounted==='dino'&&player.y<shoreline-70){toast('Ride your sea-lizard down to the water!');return}let targetX=clamp(player.x+player.face*(mounted==='dino'?175:mounted==='horse'?140:112),50,1150);let targetY=mounted==='dino'?Math.max(shore(targetX)+75,player.y+75):shore(targetX)+92;targetY=clamp(targetY,shore(targetX)+55,610);cast={phase:'cast',t:0,biteAt:2.1+Math.random()*2.2,x:targetX,y:targetY,fromX:player.x,fromY:player.y-15,miss:0};updateHud();ping(480,.08)}
+function catchFish(){const kinds=['Silverfin','Redwater bass','Moon-eye trout'];count++;let reward=Math.floor(4+Math.random()*8);coins+=reward;cast.phase='caught';cast.t=0;cast.name=kinds[Math.floor(Math.random()*kinds.length)];toast('Got one! '+cast.name+'  +$'+reward);updateHud();for(let i=0;i<16;i++)particles.push({x:cast.x,y:cast.y,vx:(Math.random()-.5)*140,vy:-40-Math.random()*130,t:.6+Math.random()*.55,color:['#f6d487','#f5e7c2','#f1a75e'][i%3]});ping(760,.16);if(count>=5)setTimeout(()=>{if(mode==='playing')win()},800)}
+function cancelCast(msg){cast=null;toast(msg);updateHud()}
+function mount(){if(mode!=='playing')return;if(mounted){if(mounted==='dino'&&player.y>shore(player.x)-25){toast('Find the shore to hop off!');return}mounted=null;toast('Back on your boots.');updateHud();return}let dh=Math.hypot(player.x-horse.x,player.y-horse.y),dd=Math.hypot(player.x-dino.x,player.y-dino.y);if(Math.min(dh,dd)>87){toast('Get closer to your horse or sea-lizard.');return}mounted=dd<dh?'dino':'horse';if(mounted==='dino'){dino.x=player.x;dino.y=player.y+8}else{horse.x=player.x;horse.y=player.y+7}toast(mounted==='dino'?'Sea-lizard saddled! Deep water is yours.':'Mustang saddled! Ride like the wind.');updateHud()}
+function tick(dt){if(mode!=='playing')return;elapsed+=dt;if(toastTimer>0){toastTimer-=dt;if(toastTimer<=0)$('toast').classList.remove('show')}
+let dx=(held.has('right')||held.has('d')?1:0)-(held.has('left')||held.has('a')?1:0),dy=(held.has('down')||held.has('s')?1:0)-(held.has('up')||held.has('w')?1:0);if(dx&&dy){dx*=.707;dy*=.707}if(dx)player.face=dx>0?1:-1;let speed=mounted==='horse'?225:mounted==='dino'?190:145;player.x=clamp(player.x+dx*speed*dt,55,1145);player.y+=dy*speed*.67*dt;
+if(mounted==='dino'){player.y=clamp(player.y,shore(player.x)-45,592);dino.x=player.x;dino.y=player.y+8;dino.face=player.face}else{player.y=clamp(player.y,112,shore(player.x)-24);if(mounted==='horse'){horse.x=player.x;horse.y=player.y+10;horse.face=player.face}}
+if(cast){cast.t+=dt;if(cast.phase==='cast'&&cast.t>=.55)cast.phase='wait';if(cast.phase==='wait'&&cast.t>=cast.biteAt){cast.phase='bite';cast.t=0;toast('A BITE! Reel in now!');ping(660,.1)}if(cast.phase==='bite'&&cast.t>2.3)cancelCast('Too slow! That one slipped away.');if(cast.phase==='caught'&&cast.t>1.3){cast=null;updateHud()}}
+for(const f of fishies){f.x+=Math.sin(elapsed*1.6+f.p)*.22;f.y+=Math.sin(elapsed*2+f.p)*.12}if(Math.random()<dt*1.3)fishies.push({x:30+Math.random()*1140,y:shore(500)+100+Math.random()*190,p:Math.random()*9});if(fishies.length>14)fishies.shift();particles=particles.filter(p=>p.t>0);for(const p of particles){p.t-=dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=230*dt}}
+const keys={ArrowUp:'up',w:'up',ArrowDown:'down',s:'down',ArrowLeft:'left',a:'left',ArrowRight:'right',d:'right'};window.addEventListener('keydown',e=>{if(keys[e.key]){held.add(keys[e.key]);e.preventDefault()}if(e.key===' '||e.code==='Space'){e.preventDefault();if(!e.repeat)pressSpace()}if(e.key.toLowerCase()==='e'&&!e.repeat)mount()});window.addEventListener('keyup',e=>{if(keys[e.key])held.delete(keys[e.key])});window.addEventListener('blur',()=>held.clear());$('startBtn').addEventListener('click',start);$('castTouch').addEventListener('pointerdown',e=>{e.preventDefault();pressSpace()});$('mountTouch').addEventListener('pointerdown',e=>{e.preventDefault();mount()});document.querySelectorAll('[data-dir]').forEach(b=>{const dir=b.dataset.dir;b.addEventListener('pointerdown',e=>{e.preventDefault();held.add(dir);b.setPointerCapture(e.pointerId)});for(const ev of ['pointerup','pointercancel','lostpointercapture'])b.addEventListener(ev,()=>held.delete(dir))});$('soundBtn').addEventListener('click',()=>{soundOn=!soundOn;$('soundBtn').innerHTML=soundOn?'♫ &nbsp; SOUND ON':'♫ &nbsp; SOUND OFF';if(soundOn)ping(520,.1)});
+
+/* ----- illustrated frontier scene ----- */
+function ellipse(x,y,w,h,c){ctx.beginPath();ctx.ellipse(x,y,w,h,0,0,Math.PI*2);ctx.fillStyle=c;ctx.fill()}
+function line(x1,y1,x2,y2,c,w=2){ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.strokeStyle=c;ctx.lineWidth=w;ctx.stroke()}
+function poly(points,c){ctx.beginPath();points.forEach((p,i)=>i?ctx.lineTo(p[0],p[1]):ctx.moveTo(p[0],p[1]));ctx.closePath();ctx.fillStyle=c;ctx.fill()}
+
+function drawSky(){
+  const g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#8d9a80');g.addColorStop(.48,'#c5b184');g.addColorStop(1,'#7d7653');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  ellipse(915,118,96,96,'#d9c18b55');ellipse(915,118,62,62,'#e8c98a88');
+  ctx.globalAlpha=.38;ctx.fillStyle='#f2dfad';ctx.beginPath();ctx.arc(895,98,3,0,7);ctx.arc(942,130,2,0,7);ctx.fill();ctx.globalAlpha=1;
+  ctx.fillStyle='#64735c';ctx.beginPath();ctx.moveTo(0,315);ctx.quadraticCurveTo(180,274,320,306);ctx.quadraticCurveTo(500,252,650,300);ctx.quadraticCurveTo(830,250,980,292);ctx.quadraticCurveTo(1110,270,1200,300);ctx.lineTo(1200,420);ctx.lineTo(0,420);ctx.fill();
+  ctx.fillStyle='#52624d';ctx.beginPath();ctx.moveTo(0,334);ctx.quadraticCurveTo(190,292,350,322);ctx.quadraticCurveTo(580,278,760,326);ctx.quadraticCurveTo(990,280,1200,332);ctx.lineTo(1200,450);ctx.lineTo(0,450);ctx.fill();
+}
+
+function drawBeach(){
+  ctx.fillStyle='#4d7e77';ctx.fillRect(0,350,W,350);
+  ctx.fillStyle='#a9b58a';ctx.beginPath();ctx.moveTo(0,350);for(let x=0;x<=W;x+=20)ctx.lineTo(x,shore(x));ctx.lineTo(0,350);ctx.fill();
+  ctx.fillStyle='#c7b985';ctx.beginPath();ctx.moveTo(0,shore(0)+17);for(let x=0;x<=W;x+=12)ctx.lineTo(x,shore(x)+17);ctx.lineTo(W,620);ctx.lineTo(0,620);ctx.fill();
+  ctx.fillStyle='#6f9d8e';ctx.beginPath();ctx.moveTo(0,shore(0)+35);for(let x=0;x<=W;x+=16)ctx.lineTo(x,shore(x)+35+Math.sin(x*.02+elapsed)*2);ctx.lineTo(W,700);ctx.lineTo(0,700);ctx.fill();
+  ctx.fillStyle='#89aaa0';for(let y=455;y<665;y+=38){ctx.beginPath();for(let x=-30;x<W+30;x+=55){let yy=y+Math.sin(x*.012+y)*3;ctx.moveTo(x,yy);ctx.quadraticCurveTo(x+18,yy-4,x+36,yy)}ctx.strokeStyle='#b0c1a688';ctx.lineWidth=2;ctx.stroke()}
+  // wet shoreline foam
+  ctx.beginPath();for(let x=0;x<=W;x+=10){let y=shore(x)+16+Math.sin(x*.03+elapsed*1.7)*2;x?ctx.lineTo(x,y):ctx.moveTo(x,y)}ctx.strokeStyle='#edf0cbb5';ctx.lineWidth=7;ctx.stroke();
+  // long shore texture
+  ctx.fillStyle='#9d9b70';for(let i=0;i<38;i++){let x=(i*73+41)%W,y=shore(x)+48+(i*31)%190;ellipse(x,y,2+(i%3),1,'#7f806088')}
+}
+
+function drawProps(){
+  // driftwood
+  poly([[74,488],[175,468],[190,476],[92,501]],'#66543a');line(90,493,150,477,'#b08d5f',4);poly([[120,476],[126,451],[132,450],[130,479]],'#795f40');
+  // fence on the bluff
+  line(0,312,400,318,'#4e4a36',5);line(0,338,400,338,'#554933',5);
+  for(let x=20;x<390;x+=70){line(x,300,x,360,'#6a5b3b',8);poly([[x-7,306],[x+7,306],[x+4,324],[x-5,324]],'#776444')}
+  // fish basket
+  ellipse(205,493,27,8,'#4a4a35');ctx.fillStyle='#806844';ctx.fillRect(181,462,48,34);ctx.strokeStyle='#c39a5d';ctx.lineWidth=3;for(let y=467;y<493;y+=7){ctx.beginPath();ctx.moveTo(182,y);ctx.quadraticCurveTo(205,y-6,228,y);ctx.stroke()}line(205,460,205,449,'#806844',3);
+  // shack sign and post
+  ctx.fillStyle='#3f4a38';ctx.fillRect(1040,245,118,86);ctx.fillStyle='#5c6b52';ctx.beginPath();ctx.moveTo(1028,245);ctx.lineTo(1098,215);ctx.lineTo(1168,245);ctx.fill();line(1055,318,1055,371,'#5f4c35',10);line(1143,318,1143,366,'#5f4c35',10);
+  ctx.save();ctx.translate(1098,277);ctx.rotate(-.03);ctx.fillStyle='#ddb764';ctx.font="bold 13px 'DM Mono'";ctx.textAlign='center';ctx.fillText('REDWATER',0,0);ctx.restore();
+  // posts and rope
+  for(let x of [930,1015,1100]){ctx.fillStyle='#5d5038';ctx.fillRect(x-4,310,8,72);ellipse(x,309,9,5,'#796746')}line(930,323,1015,329,'#a79264',2);line(1015,329,1100,319,'#a79264',2);
+}
+
+function drawFish(f){ctx.save();ctx.translate(f.x,f.y);ctx.scale(.8,1);ctx.rotate(Math.sin(f.p+elapsed)*.08);ellipse(0,0,8,4,'#d9a24d');poly([[8,0],[18,-5],[18,5]],'#c88d42');ellipse(-3,-1,3,2,'#6f7e68');ctx.restore()}
+
+function drawHorse(h){ctx.save();ctx.translate(h.x,h.y);ctx.scale(h.face,1);
+  ellipse(-4,-29,34,17,'#9a5736');ellipse(24,-42,13,16,'#85502f');poly([[33,-53],[42,-70],[45,-54]],'#85502f');poly([[14,-56],[12,-70],[18,-57]],'#6e402d');ellipse(26,-43,5,4,'#a9b18d');ellipse(28,-44,2,1,'#1d1d18');
+  ctx.fillStyle='#3a3027';ellipse(31,-55,3,7,'#2e2a24');ctx.fill();poly([[13,-58],[8,-67],[18,-61]],'#342c25');
+  // legs
+  ctx.strokeStyle='#75422f';ctx.lineWidth=8;ctx.beginPath();ctx.moveTo(-20,-20);ctx.lineTo(-27,8);ctx.moveTo(7,-18);ctx.lineTo(12,8);ctx.moveTo(20,-21);ctx.lineTo(27,7);ctx.moveTo(-5,-18);ctx.lineTo(-8,8);ctx.stroke();line(-27,10,-18,10,'#2a2923',5);line(12,10,21,10,'#2a2923',5);
+  poly([[-35,-36],[-18,-48],[10,-48],[14,-35],[-28,-31]],'#9a5736');ctx.fillStyle='#4b3929';ellipse(-3,-31,24,5,'#4b3929');line(-6,-49,-9,-69,'#5a402c',3);line(-13,-29,-42,-17,'#6f4a32',3);ellipse(-43,-16,12,4,'#c7ad75');ctx.restore()
+}
+
+function drawDino(d){ctx.save();ctx.translate(d.x,d.y);ctx.scale(d.face,1);
+  // tail and body
+  poly([[-40,-28],[-78,-37],[-115,-28],[-81,-18],[-40,-12]],'#7f8c62');ellipse(-15,-31,48,24,'#87966d');ellipse(31,-45,23,21,'#9aa47a');poly([[26,-62],[25,-77],[36,-64]],'#7f8c62');poly([[43,-58],[54,-67],[50,-54]],'#7f8c62');ellipse(43,-46,4,3,'#e2d19a');ellipse(46,-47,2,2,'#20251b');
+  // sailback spines
+  poly([[-25,-54],[-16,-70],[-8,-53],[-1,-76],[9,-52],[18,-68],[25,-49]],'#b2a777');
+  // legs
+  ctx.strokeStyle='#73815f';ctx.lineWidth=12;ctx.beginPath();ctx.moveTo(-28,-11);ctx.lineTo(-34,18);ctx.moveTo(22,-12);ctx.lineTo(31,16);ctx.moveTo(8,-12);ctx.lineTo(13,18);ctx.moveTo(-12,-12);ctx.lineTo(-18,18);ctx.stroke();ellipse(-34,20,15,5,'#697657');ellipse(31,18,15,5,'#697657');ellipse(13,20,13,4,'#697657');ellipse(-18,20,13,4,'#697657');
+  // saddle and blanket
+  poly([[-20,-53],[19,-51],[25,-39],[-18,-39]],'#a57942');ellipse(1,-50,27,7,'#d6b76f');line(-8,-48,-8,-25,'#6c4b31',4);line(12,-48,12,-25,'#6c4b31',4);ctx.restore()
+}
+
+function drawPlayer(p){ctx.save();ctx.translate(p.x,p.y);ctx.scale(p.face,1);
+  if(mounted){ctx.translate(0,-10)}
+  // hat
+  ellipse(0,-67,21,5,'#503d29');poly([[-12,-68],[-8,-82],[9,-82],[14,-68]],'#704e31');ellipse(1,-76,16,4,'#85623d');line(-10,-72,12,-72,'#b89255',3);
+  // head and vest
+  ellipse(0,-55,9,11,'#b07a53');ctx.fillStyle='#d9a15e';ctx.beginPath();ctx.moveTo(-8,-50);ctx.lineTo(8,-50);ctx.lineTo(10,-20);ctx.lineTo(-10,-20);ctx.fill();ctx.fillStyle='#4d4f3d';ctx.fillRect(-10,-48,20,29);line(-3,-48,-3,-23,'#c49a5d',2);ellipse(-14,-39,5,10,'#4d4f3d');ellipse(14,-39,5,10,'#4d4f3d');
+  // legs
+  line(-7,-20,-10,5,'#596150',9);line(7,-20,11,5,'#596150',9);line(-12,7,-4,7,'#3a3127',5);line(7,7,15,7,'#3a3127',5);
+  // arms / fishing rod
+  line(11,-42,24,-28,'#b07a53',6);if(cast){line(24,-28,cast.fromX-p.x,cast.fromY-p.y,'#b07a53',5)}else line(-11,-42,-22,-26,'#b07a53',6);
+  ctx.restore()
+}
+
+function drawCast(){if(!cast)return;
+  const holder=mounted==='dino'?dino:mounted==='horse'?horse:player;
+  let handX=holder.x+holder.face*28,handY=holder.y-46;
+  // rod
+  line(handX,handY,cast.x+(cast.phase==='caught'?0:18),cast.y-50,'#8d5b32',3);
+  // line and bobber
+  ctx.setLineDash([3,4]);ctx.beginPath();ctx.moveTo(cast.x+18,cast.y-50);ctx.quadraticCurveTo((handX+cast.x)/2,cast.y-18,cast.x,cast.y);ctx.strokeStyle='#f1e5b9';ctx.lineWidth=1;ctx.stroke();ctx.setLineDash([]);
+  if(cast.phase!=='caught'){ellipse(cast.x,cast.y,7,7,cast.phase==='bite'?'#f1b34f':'#f7f0d1');ellipse(cast.x,cast.y+4,3,2,'#bc3d2d')}
+}
+
+function drawParticles(){for(const p of particles){ctx.globalAlpha=Math.max(0,p.t);ellipse(p.x,p.y,2,2,p.color)}ctx.globalAlpha=1}
+
+function draw(){
+  ctx.clearRect(0,0,W,H);drawSky();drawBeach();drawProps();
+  for(const f of fishies)drawFish(f);
+  // scene actor depth
+  if(mounted==='dino')drawDino(dino);else if(mounted==='horse')drawHorse(horse);else{drawHorse(horse);drawDino(dino)}
+  if(mounted==='horse')drawHorse(horse);
+  if(mounted==='dino')drawDino(dino);
+  drawPlayer(player);drawCast();drawParticles();
+}
+
+function loop(now){const dt=Math.min(.033,(now-last)/1000||0);last=now;elapsed+=mounted?0:0;tick(dt);draw();requestAnimationFrame(loop)}requestAnimationFrame(loop);
+})();
+</script></body></html>
